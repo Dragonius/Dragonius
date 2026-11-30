@@ -63,7 +63,7 @@ Specialisations: Data Analytics & AI (30 ECTS) and Infrastructure & Systems (30 
 - [www_game](https://github.com/Dragonius/www_game): PHP web game ("Game of space business") (PHP / MySQL)
 - [rpg_hahmo_statiikka](https://github.com/Dragonius/rpg_hahmo_statiikka): RPG character stats tracker (PHP / MySQL)
 - [Squid_access_log_data](https://github.com/Dragonius/Squid_access_log_data): Perl parser for Squid logs (cache hit/miss)
-- [Pena_Java](https://github.com/Dragonius/Pena_Java): Java application at Metropolia
+- [Pena_Java](https://github.com/Dragonius/Pena_Java): Java application was made when i was at Metropolia
 
 ## Currently Interested In
 
