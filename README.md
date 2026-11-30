@@ -7,25 +7,50 @@
 
 # Software Developer | Python, PHP, AI & Infrastructure
 
-Information and Communication Technology student at JAMK University of Applied Sciences, Finland, with **195 ECTS** completed towards a Bachelor's degree.
+Information and Communication Technology student at JAMK University of Applied Sciences, Finland.
 
-I build web applications and automation, and I understand the infrastructure they run on: Linux and Windows servers, networks, monitoring and security. My studies include specialisations in Data Analytics & AI (30 ECTS) and Infrastructure & Systems (30 ECTS).
+**195 ECTS** completed towards a Bachelor's degree.
+
+I build web applications and automation, and I understand the infrastructure they run on.
+
+Linux and Windows servers, networks, monitoring and security.
+
+Specialisations: Data Analytics & AI (30 ECTS) and Infrastructure & Systems (30 ECTS).
 
 ## Technical Skills
 
-| Area | Skills |
-|---|---|
-| **Languages** | Python · PHP · SQL / MySQL · JavaScript · Java · Perl |
-| **Software Development** | Full-stack web development · Software testing and quality assurance · Project management |
-| **DevOps & Automation** | Git and GitHub · GitHub Actions / CI/CD · Scripting and automation |
-| **AI & Data Analytics** | Machine learning · Deep learning · Data preprocessing · Data analysis and visualization · AI/DA project work |
-| **Infrastructure & Systems** | Linux administration · Windows Server and Domain administration · Service platforms · Scalability and high availability · Service management and monitoring |
-| **Networking & Security** | Local area and data networks · Cybersecurity · Attack and defence methods |
-| **IoT** | IoT systems · Raspberry Pi |
+**Languages**
+- Python · PHP · SQL / MySQL · JavaScript · Java · Perl
+
+**Software Development**
+- Full-stack web development
+- Software testing and quality assurance
+- Project management
+
+**DevOps & Automation**
+- Git and GitHub · GitHub Actions / CI/CD
+- Scripting and automation
+
+**AI & Data Analytics**
+- Machine learning · Deep learning · Data preprocessing
+- Data analysis and visualization · AI/DA project work
+
+**Infrastructure & Systems**
+- Linux administration
+- Windows Server and Domain administration
+- Service platforms · Scalability and high availability
+- Service management and monitoring
+
+**Networking & Security**
+- LAN and data networks · Cybersecurity
+- Attack and defence methods
+
+**IoT**
+- IoT systems · Raspberry Pi
 
 ## Education
 
-**JAMK University of Applied Sciences** — Bachelor's degree, Information and Communication Technology
+**JAMK University of Applied Sciences** — Bachelor's degree, ICT
 
 - 195 ECTS completed
 - Data Analytics and Artificial Intelligence: 30 ECTS
@@ -35,10 +60,10 @@ I build web applications and automation, and I understand the infrastructure the
 
 ## Selected Work
 
-- [www_game](https://github.com/Dragonius/www_game): PHP web game ("Game of space business")
-- [rpg_hahmo_statiikka](https://github.com/Dragonius/rpg_hahmo_statiikka): RPG character stats and location tracker (PHP / MySQL)
-- [Squid_access_log_data](https://github.com/Dragonius/Squid_access_log_data): Perl parser for Squid access logs, calculates cache hit/miss ratios
-- [Pena_Java](https://github.com/Dragonius/Pena_Java): Java application
+- [www_game](https://github.com/Dragonius/www_game): PHP web game ("Game of space business") (PHP / MySQL)
+- [rpg_hahmo_statiikka](https://github.com/Dragonius/rpg_hahmo_statiikka): RPG character stats tracker (PHP / MySQL)
+- [Squid_access_log_data](https://github.com/Dragonius/Squid_access_log_data): Perl parser for Squid logs (cache hit/miss)
+- [Pena_Java](https://github.com/Dragonius/Pena_Java): Java application at Metropolia
 
 ## Currently Interested In
 
@@ -50,7 +75,7 @@ I build web applications and automation, and I understand the infrastructure the
 
 ## Opportunities
 
-Interested in roles that combine application development with infrastructure, automation and AI.
+Interested in roles that combine development, infrastructure, automation and AI.
 
 Open to full-time Junior Software Developer and Junior Full Stack Developer opportunities in Finland.
 </td>
